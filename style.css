@@ -1,0 +1,21 @@
+h2{ 
+    background-color: lightskyblue;
+    color: #0069A3 ;
+}
+#S2{
+    color: #0069A3;
+    font-weight: bolder;
+}
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+   
+}
+/* img{
+    position: relative;
+    left: 5px;
+    display: grid;
+    align-items: right ;
+    align-content: right;
+} */
